@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🎯 Patrón MVC - Estructura del Proyecto
 
 Este proyecto implementa el patrón de arquitectura **MVC** (Modelo - Vista - Controlador) para lograr una separación clara de responsabilidades, mejor mantenimiento y escalabilidad del sistema.
@@ -106,3 +107,6 @@ Apasionada por la **arquitectura de software**, la **programación limpia** y la
 📚 Convencida de que el conocimiento no tiene límites, siempre en constante aprendizaje y con el firme propósito de mejorar cada línea de código escrita.
 
 ✨ *"El código bien hecho no solo funciona, también se entiende y se disfruta."*
+=======
+# proyecto_team_08
+>>>>>>> 28a35fa4176cd571ff9474f4bf0c9df29584bd22
